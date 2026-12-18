@@ -5,7 +5,7 @@ Category VARCHAR(120),
 name VARCHAR(150) NOT NULL,
 mrp NUMERIC(8,2),
 DISCOUNTPERCENT NUMERIC(5,2),
-availableeQuantity INTEGER,
+availableQuantity INTEGER,
 discountedSellingPrice NUMERIC(8,2),
 weightInGms INTEGER,
 OUTOFSTOCK BOOLEAN,
@@ -36,7 +36,7 @@ discountedSellingPrice IS NULL
 OR
 weightInGms IS NULL
 OR
-availableeQuantity IS NULL
+availableQuantity IS NULL
 OR
 outOfStock IS NULL
 OR
